@@ -14,8 +14,8 @@ keywords = ["lora", "dora", "peft", "safetensors", "bfloat16", "model-merging"]
 dependencies = ["numpy>=1.24", "safetensors>=0.6.2"]
 
 [project.urls]
-Repository = "https://github.com/antonsoo/mergeglass"
-Issues = "https://github.com/antonsoo/mergeglass/issues"
+Repository = "https://github.com/anthonymerx/mergeglass"
+Issues = "https://github.com/anthonymerx/mergeglass/issues"
 
 [project.scripts]
 mergeglass = "mergeglass.cli:main"

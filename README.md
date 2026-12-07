@@ -59,7 +59,7 @@ BF16 next-token choices. [Matched eager/SDPA comparison](studies/forward/attenti
 With Python 3.10+ and [uv](https://docs.astral.sh/uv/):
 
 ```sh
-git clone https://github.com/antonsoo/mergeglass && cd mergeglass
+git clone https://github.com/anthonymerx/mergeglass && cd mergeglass
 uv sync --locked --no-dev
 uv run --no-dev mergeglass examples/rounding/base examples/rounding/adapter examples/rounding/merged-bf16 --json report.json
 ```
